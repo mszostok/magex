@@ -1,6 +1,6 @@
 module go.szostok.io/magex
 
-go 1.18
+go 1.22
 
 require (
 	github.com/carolynvs/magex v0.9.0
@@ -11,7 +11,7 @@ require (
 
 require (
 	github.com/Masterminds/semver/v3 v3.1.1 // indirect
-	github.com/andybalholm/brotli v1.0.1 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/dsnet/compress v0.0.2-0.20210315054119-f66993602bf5 // indirect
 	github.com/golang/snappy v0.0.2 // indirect
 	github.com/klauspost/compress v1.11.4 // indirect
